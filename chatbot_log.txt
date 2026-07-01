@@ -1,0 +1,4 @@
+[2026-02-11 15:55:33] user: 4
+[2026-02-11 15:55:33] bot: Estamos ubicados en el centro de la ciudad (Dirección de ejemplo).
+[2026-02-11 15:55:38] user: 5
+[2026-02-11 15:55:38] bot: Puedes registrar tu reclamo indicando: nombre, cédula, detalle y fecha. Lo atenderemos en 24-48 horas.

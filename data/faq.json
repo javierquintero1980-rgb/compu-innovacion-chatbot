@@ -1,0 +1,223 @@
+{
+  "metadata": {
+    "title": "FAQ Compu Innovación",
+    "version": "1.2",
+    "updated": "2026-06-30"
+  },
+  "items": [
+    {
+      "id": "saludo",
+      "questions": [
+        "hola",
+        "buenas",
+        "buenos dias",
+        "buenas tardes",
+        "buenas noches",
+        "hey",
+        "que tal"
+      ],
+      "answer": "👋 ¡Hola! Estoy aquí para ayudarte.\n¿En qué te puedo asistir hoy?\n\n- 🛒 Ventas y productos\n- 🛠️ Soporte técnico\n- 📅 Agendar cita\n- 📍 Ubicación y horarios\n- 👤 Hablar con un asesor\n\n(Escribe una opción o usa los botones del chat)"
+    },
+    {
+      "id": "menu",
+      "questions": [
+        "menu",
+        "menú",
+        "inicio",
+        "volver al menu",
+        "volver al menú",
+        "opciones",
+        "ayuda"
+      ],
+      "answer": "✅ Menú principal:\n- 🛒 Ventas y productos\n- 🛠️ Soporte técnico\n- 📅 Agendar cita\n- 📍 Ubicación y horarios\n- 👤 Hablar con un asesor"
+    },
+    {
+      "id": "asesor",
+      "questions": [
+        "hablar con un asesor",
+        "asesor",
+        "vendedor",
+        "ventas",
+        "humano",
+        "agente",
+        "representante"
+      ],
+      "answer": "👤 Con gusto. Para atención inmediata, contáctanos por WhatsApp al +593 992309063 (también puedes abrir el catálogo en WhatsApp)."
+    },
+    {
+      "id": "horario",
+      "questions": [
+        "horario",
+        "horarios",
+        "a que hora abren",
+        "a que hora cierran",
+        "atienden hoy",
+        "atienden sabado",
+        "abren domingo",
+        "hora de atencion",
+        "horas de atencion"
+      ],
+      "answer": "Nuestro horario de atención es de lunes a sábado, de 08:00 a 18:00. Los domingos no atendemos. Las reparaciones se realizan bajo cita."
+    },
+    {
+      "id": "ubicacion",
+      "questions": [
+        "ubicacion",
+        "direccion",
+        "donde quedan",
+        "como llego",
+        "pusuqui",
+        "quito",
+        "juan de velazco",
+        "pedro porras",
+        "mapa"
+      ],
+      "answer": "Estamos en Quito – Pusuquí Chico Alto, calles Juan de Velazco y Pedro Porras."
+    },
+    {
+      "id": "contacto",
+      "questions": [
+        "contacto",
+        "telefono",
+        "whatsapp",
+        "numero",
+        "celular",
+        "llamar",
+        "escribir"
+      ],
+      "answer": "Puedes contactarnos por WhatsApp o llamada al +593 992309063."
+    },
+    {
+      "id": "catalogo_whatsapp",
+      "questions": [
+        "catalogo",
+        "catálogo",
+        "productos en whatsapp",
+        "ver catalogo",
+        "ver catálogo",
+        "link catalogo",
+        "wa catalogo"
+      ],
+      "answer": "Aquí tienes nuestro catálogo de productos en WhatsApp: https://wa.me/c/593992309063"
+    },
+    {
+      "id": "productos",
+      "questions": [
+        "que venden",
+        "productos",
+        "articulos",
+        "artículos",
+        "tecnologia",
+        "tecnología",
+        "computadoras",
+        "computadores",
+        "laptops",
+        "pc",
+        "perifericos",
+        "periféricos",
+        "teclados",
+        "mouse",
+        "audifonos",
+        "audífonos",
+        "discos duros",
+        "ssd",
+        "ram",
+        "antivirus",
+        "pendrive",
+        "pendrives",
+        "impresoras",
+        "tintas",
+        "camaras",
+        "cámaras",
+        "seguridad"
+      ],
+      "answer": "Vendemos artículos tecnológicos como laptops y PCs, teclados y periféricos, discos duros/SSD, componentes (RAM, fuentes, etc.), antivirus, pendrives, impresoras y tintas, y cámaras/seguridad."
+    },
+    {
+      "id": "servicio_tecnico",
+      "questions": [
+        "servicio tecnico",
+        "servicio técnico",
+        "reparacion",
+        "reparación",
+        "mantenimiento",
+        "arreglo",
+        "arreglos",
+        "soporte",
+        "diagnostico",
+        "diagnóstico",
+        "revisar mi pc",
+        "mi laptop no prende",
+        "pantalla",
+        "teclado dañado",
+        "puerto dañado"
+      ],
+      "answer": "Ofrecemos servicio técnico para computadoras y equipos: mantenimiento preventivo, formateo/instalación de Windows, limpieza interna, cambio de pasta térmica, reparación de laptops (bisagras/puertos/teclado), recuperación de información, configuración de redes/routers e impresoras. Trabajamos bajo cita."
+    },
+    {
+      "id": "servicio_domicilio",
+      "questions": [
+        "a domicilio",
+        "domicilio",
+        "van a mi casa",
+        "visita tecnica",
+        "visita técnica",
+        "servicio en casa",
+        "retiro",
+        "delivery",
+        "vienen a mi casa",
+        "pueden venir",
+        "ir a mi casa"
+      ],
+      "answer": "🏠 Sí, ofrecemos servicio técnico a domicilio. Para coordinarlo dime tu nombre, tu sector o barrio y qué equipo necesitas que revisemos.\n\nEjemplo: Javier, Calderón, Laptop\n\nO escríbenos directamente por WhatsApp al +593 992309063."
+    },
+    {
+      "id": "citas",
+      "questions": [
+        "cita",
+        "agendar",
+        "agenda",
+        "turno",
+        "reservar",
+        "para cuando",
+        "pueden hoy",
+        "pueden mañana"
+      ],
+      "answer": "Las reparaciones se realizan bajo cita. Para agendar, envíanos por WhatsApp tu nombre, el equipo (laptop/PC/impresora/otro) y una breve descripción del problema.\n\nWhatsApp: +593 992309063"
+    },
+    {
+      "id": "correo",
+      "questions": [
+        "correo",
+        "email",
+        "mail",
+        "correo electronico",
+        "correo electrónico"
+      ],
+      "answer": "Nuestro correo de contacto es javierqu74@gmail.com."
+    },
+    {
+      "id": "sin_info",
+      "questions": [
+        "metodos de pago",
+        "métodos de pago",
+        "pago",
+        "transferencia",
+        "tarjeta",
+        "garantia",
+        "garantía",
+        "precio",
+        "precios",
+        "costo",
+        "costos",
+        "valor",
+        "valores",
+        "envio",
+        "envío",
+        "envios",
+        "envíos"
+      ],
+      "answer": "Para darte una respuesta correcta, necesito confirmar esta información. ✅\n\nCuéntame qué producto o servicio necesitas (modelo, marca y/o descripción) y te ayudamos con disponibilidad y valor.\n\nSi es urgente, puedes escribirnos por WhatsApp al +593 992309063."
+    }
+  ]
+}
